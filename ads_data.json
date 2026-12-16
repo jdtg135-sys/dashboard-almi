@@ -2,106 +2,106 @@
   "_instrucciones": "Actualiza estos numeros manualmente cada semana copiandolos de Meta Ads Manager y Google Ads. Luego ejecuta ejecutar_actualizacion.bat",
   "periodo": "7 dias completos",
   "meta_ads": {
-    "inversion": 3462633,
-    "impresiones": 328736,
-    "clics": 13089,
-    "resultados": 910,
-    "costo_por_resultado": 3805,
-    "inversion_prev": 3467867,
-    "impresiones_prev": 331296,
-    "clics_prev": 13219,
-    "resultados_prev": 930,
-    "costo_por_resultado_prev": 3729,
+    "inversion": 4001191,
+    "impresiones": 386315,
+    "clics": 14371,
+    "resultados": 955,
+    "costo_por_resultado": 4190,
+    "inversion_prev": 3463332,
+    "impresiones_prev": 328799,
+    "clics_prev": 13091,
+    "resultados_prev": 910,
+    "costo_por_resultado_prev": 3806,
     "valor_conversion": {
-      "compras": 910,
-      "valor": 937432991,
-      "valor_por_compra": 1030146
+      "compras": 955,
+      "valor": 994958247,
+      "valor_por_compra": 1041841
     },
     "campanas": [
       {
         "nombre": "C4 - Retargeting caliente - Oct2026",
         "estado": "Active",
-        "presupuesto_dia": 185546,
-        "impresiones": 114431,
-        "clics": 4233,
-        "ctr": 3.7,
-        "cpc_promedio": 299.4,
-        "gasto": 1267352,
-        "resultados": 317,
-        "costo_por_resultado": 3998,
+        "presupuesto_dia": 124000,
+        "impresiones": 139837,
+        "clics": 4962,
+        "ctr": 3.55,
+        "cpc_promedio": 320.72,
+        "gasto": 1591431,
+        "resultados": 386,
+        "costo_por_resultado": 4123,
         "prev": {
           "nombre": "C4 - Retargeting caliente - Oct2026",
-          "gasto": 1268126,
-          "impresiones": 113404,
-          "clics": 4230,
-          "ctr": 3.73,
-          "cpc_promedio": 299.79,
-          "resultados": 350,
-          "costo_por_resultado": 3623
+          "gasto": 1267565,
+          "impresiones": 114452,
+          "clics": 4233,
+          "ctr": 3.7,
+          "cpc_promedio": 299.45,
+          "resultados": 317,
+          "costo_por_resultado": 3999
         }
       },
       {
         "nombre": "C2 - Empleados sector privado - Oct2026",
         "estado": "Active",
-        "presupuesto_dia": 185546,
-        "impresiones": 115105,
-        "clics": 4573,
-        "ctr": 3.97,
-        "cpc_promedio": 274.25,
-        "gasto": 1254163,
-        "resultados": 309,
-        "costo_por_resultado": 4059,
+        "presupuesto_dia": 130000,
+        "impresiones": 123601,
+        "clics": 4669,
+        "ctr": 3.78,
+        "cpc_promedio": 290.02,
+        "gasto": 1354090,
+        "resultados": 283,
+        "costo_por_resultado": 4785,
         "prev": {
           "nombre": "C2 - Empleados sector privado - Oct2026",
-          "gasto": 1261518,
-          "impresiones": 119844,
-          "clics": 4806,
-          "ctr": 4.01,
-          "cpc_promedio": 262.49,
-          "resultados": 339,
-          "costo_por_resultado": 3721
+          "gasto": 1254581,
+          "impresiones": 115136,
+          "clics": 4575,
+          "ctr": 3.97,
+          "cpc_promedio": 274.23,
+          "resultados": 309,
+          "costo_por_resultado": 4060
         }
       },
       {
         "nombre": "C1 - Convenio por sectores - Oct2026",
         "estado": "Active",
-        "presupuesto_dia": 127937,
-        "impresiones": 92504,
-        "clics": 3845,
-        "ctr": 4.16,
-        "cpc_promedio": 226.22,
-        "gasto": 869830,
-        "resultados": 284,
-        "costo_por_resultado": 3063,
+        "presupuesto_dia": 150000,
+        "impresiones": 122548,
+        "clics": 4709,
+        "ctr": 3.84,
+        "cpc_promedio": 223.61,
+        "gasto": 1052988,
+        "resultados": 286,
+        "costo_por_resultado": 3682,
         "prev": {
           "nombre": "C1 - Convenio por sectores - Oct2026",
-          "gasto": 867255,
-          "impresiones": 92401,
-          "clics": 3779,
-          "ctr": 4.09,
-          "cpc_promedio": 229.49,
-          "resultados": 241,
-          "costo_por_resultado": 3599
+          "gasto": 869898,
+          "impresiones": 92515,
+          "clics": 3845,
+          "ctr": 4.16,
+          "cpc_promedio": 226.24,
+          "resultados": 284,
+          "costo_por_resultado": 3063
         }
       },
       {
         "nombre": "Campaña de formulario Copia 06/05/2026",
         "estado": "Paused",
         "presupuesto_dia": 10000,
-        "impresiones": 6696,
-        "clics": 438,
-        "ctr": 6.54,
-        "cpc_promedio": 162.76,
-        "gasto": 71288,
+        "impresiones": 329,
+        "clics": 31,
+        "ctr": 9.42,
+        "cpc_promedio": 86.52,
+        "gasto": 2682,
         "resultados": 0,
         "costo_por_resultado": 0,
         "prev": {
           "nombre": "Campaña de formulario Copia 06/05/2026",
-          "gasto": 70968,
-          "impresiones": 5647,
-          "clics": 404,
-          "ctr": 7.15,
-          "cpc_promedio": 175.66,
+          "gasto": 71288,
+          "impresiones": 6696,
+          "clics": 438,
+          "ctr": 6.54,
+          "cpc_promedio": 162.76,
           "resultados": 0,
           "costo_por_resultado": 0
         }
@@ -109,11 +109,11 @@
     ],
     "meses": [
       {
-        "inversion": 4326235,
-        "impresiones": 409815,
-        "clics": 16417,
-        "resultados": 1140,
-        "costo_por_resultado": 3795,
+        "inversion": 8247246,
+        "impresiones": 790599,
+        "clics": 30489,
+        "resultados": 2077,
+        "costo_por_resultado": 3971,
         "label": "Dic 2026"
       },
       {
@@ -134,55 +134,6 @@
       }
     ],
     "diario": [
-      {
-        "fecha": "2026-06-12",
-        "inversion": 297938,
-        "impresiones": 37788,
-        "clics": 1213,
-        "resultados": 23
-      },
-      {
-        "fecha": "2026-06-13",
-        "inversion": 239706,
-        "impresiones": 14420,
-        "clics": 652,
-        "resultados": 29
-      },
-      {
-        "fecha": "2026-06-14",
-        "inversion": 306846,
-        "impresiones": 18149,
-        "clics": 775,
-        "resultados": 56
-      },
-      {
-        "fecha": "2026-06-15",
-        "inversion": 324785,
-        "impresiones": 24345,
-        "clics": 1227,
-        "resultados": 77
-      },
-      {
-        "fecha": "2026-06-16",
-        "inversion": 241498,
-        "impresiones": 19345,
-        "clics": 897,
-        "resultados": 54
-      },
-      {
-        "fecha": "2026-06-17",
-        "inversion": 247104,
-        "impresiones": 20245,
-        "clics": 937,
-        "resultados": 85
-      },
-      {
-        "fecha": "2026-06-18",
-        "inversion": 270390,
-        "impresiones": 23073,
-        "clics": 982,
-        "resultados": 100
-      },
       {
         "fecha": "2026-06-19",
         "inversion": 215462,
@@ -1382,275 +1333,76 @@
       },
       {
         "fecha": "2026-12-07",
-        "inversion": 537374,
-        "impresiones": 48494,
+        "inversion": 537403,
+        "impresiones": 48496,
         "clics": 1866,
         "resultados": 141
       },
       {
         "fecha": "2026-12-08",
-        "inversion": 444173,
-        "impresiones": 44775,
-        "clics": 1718,
+        "inversion": 444843,
+        "impresiones": 44836,
+        "clics": 1720,
         "resultados": 119
       },
       {
         "fecha": "2026-12-09",
-        "inversion": 307161,
-        "impresiones": 30505,
-        "clics": 1214,
-        "resultados": 71
+        "inversion": 569866,
+        "impresiones": 53950,
+        "clics": 2175,
+        "resultados": 140
+      },
+      {
+        "fecha": "2026-12-10",
+        "inversion": 501214,
+        "impresiones": 48623,
+        "clics": 1829,
+        "resultados": 139
+      },
+      {
+        "fecha": "2026-12-11",
+        "inversion": 558104,
+        "impresiones": 54871,
+        "clics": 1919,
+        "resultados": 144
+      },
+      {
+        "fecha": "2026-12-12",
+        "inversion": 517646,
+        "impresiones": 46756,
+        "clics": 1867,
+        "resultados": 136
+      },
+      {
+        "fecha": "2026-12-13",
+        "inversion": 573229,
+        "impresiones": 53289,
+        "clics": 2001,
+        "resultados": 109
+      },
+      {
+        "fecha": "2026-12-14",
+        "inversion": 659925,
+        "impresiones": 61938,
+        "clics": 2194,
+        "resultados": 145
+      },
+      {
+        "fecha": "2026-12-15",
+        "inversion": 621207,
+        "impresiones": 66888,
+        "clics": 2386,
+        "resultados": 142
+      },
+      {
+        "fecha": "2026-12-16",
+        "inversion": 226282,
+        "impresiones": 24911,
+        "clics": 913,
+        "resultados": 53
       }
     ],
     "diario_campanas": [
-      {
-        "fecha": "2026-06-12",
-        "campana": "C1 - Convenio por Sectores - Jun2026",
-        "inversion": 32147,
-        "impresiones": 1851,
-        "clics": 80,
-        "resultados": 7
-      },
-      {
-        "fecha": "2026-06-12",
-        "campana": "C7 - Concurso mundialista",
-        "inversion": 134930,
-        "impresiones": 9822,
-        "clics": 348,
-        "resultados": 16
-      },
-      {
-        "fecha": "2026-06-12",
-        "campana": "Campaña de formulario Copia 06/05/2026",
-        "inversion": 76776,
-        "impresiones": 4800,
-        "clics": 267,
-        "resultados": 0
-      },
-      {
-        "fecha": "2026-06-12",
-        "campana": "Concurso mundialista",
-        "inversion": 36045,
-        "impresiones": 13099,
-        "clics": 262,
-        "resultados": 0
-      },
-      {
-        "fecha": "2026-06-12",
-        "campana": "Interacciones  Asesores comerciales 17/05/2026",
-        "inversion": 3688,
-        "impresiones": 1960,
-        "clics": 51,
-        "resultados": 0
-      },
-      {
-        "fecha": "2026-06-12",
-        "campana": "Interacciones  Empresas Varias 17/05/2026",
-        "inversion": 1850,
-        "impresiones": 1485,
-        "clics": 19,
-        "resultados": 0
-      },
-      {
-        "fecha": "2026-06-12",
-        "campana": "Interacciones  empresas de alimentos 30/05/2026",
-        "inversion": 4927,
-        "impresiones": 2052,
-        "clics": 57,
-        "resultados": 0
-      },
-      {
-        "fecha": "2026-06-12",
-        "campana": "Interacciones  empresas de seguridad 17/05/2026",
-        "inversion": 3460,
-        "impresiones": 1263,
-        "clics": 89,
-        "resultados": 0
-      },
-      {
-        "fecha": "2026-06-12",
-        "campana": "Interacciones  empresas de temporales",
-        "inversion": 4115,
-        "impresiones": 1456,
-        "clics": 40,
-        "resultados": 0
-      },
-      {
-        "fecha": "2026-06-13",
-        "campana": "C1 - Convenio por Sectores - Jun2026",
-        "inversion": 19914,
-        "impresiones": 812,
-        "clics": 48,
-        "resultados": 3
-      },
-      {
-        "fecha": "2026-06-13",
-        "campana": "C7 - Concurso mundialista",
-        "inversion": 88081,
-        "impresiones": 6531,
-        "clics": 313,
-        "resultados": 22
-      },
-      {
-        "fecha": "2026-06-13",
-        "campana": "C7 - Concurso mundialista - Conversión personalizada",
-        "inversion": 45525,
-        "impresiones": 2760,
-        "clics": 67,
-        "resultados": 4
-      },
-      {
-        "fecha": "2026-06-13",
-        "campana": "Campaña de formulario Copia 06/05/2026",
-        "inversion": 86186,
-        "impresiones": 4317,
-        "clics": 224,
-        "resultados": 0
-      },
-      {
-        "fecha": "2026-06-14",
-        "campana": "C1 - Convenio por Sectores - Jun2026",
-        "inversion": 92114,
-        "impresiones": 4837,
-        "clics": 318,
-        "resultados": 25
-      },
-      {
-        "fecha": "2026-06-14",
-        "campana": "C7 - Concurso mundialista",
-        "inversion": 119532,
-        "impresiones": 8551,
-        "clics": 214,
-        "resultados": 31
-      },
-      {
-        "fecha": "2026-06-14",
-        "campana": "C7 - Concurso mundialista - Conversión personalizada",
-        "inversion": 0,
-        "impresiones": 0,
-        "clics": 0,
-        "resultados": 0
-      },
-      {
-        "fecha": "2026-06-14",
-        "campana": "Campaña de formulario Copia 06/05/2026",
-        "inversion": 95200,
-        "impresiones": 4761,
-        "clics": 243,
-        "resultados": 0
-      },
-      {
-        "fecha": "2026-06-15",
-        "campana": "C1 - Convenio por Sectores - Jun2026",
-        "inversion": 70470,
-        "impresiones": 5360,
-        "clics": 370,
-        "resultados": 35
-      },
-      {
-        "fecha": "2026-06-15",
-        "campana": "C7 - Concurso mundialista",
-        "inversion": 151237,
-        "impresiones": 13337,
-        "clics": 516,
-        "resultados": 42
-      },
-      {
-        "fecha": "2026-06-15",
-        "campana": "C7 - Concurso mundialista - Conversión personalizada",
-        "inversion": 0,
-        "impresiones": 0,
-        "clics": 0,
-        "resultados": 0
-      },
-      {
-        "fecha": "2026-06-15",
-        "campana": "Campaña de formulario Copia 06/05/2026",
-        "inversion": 103078,
-        "impresiones": 5648,
-        "clics": 341,
-        "resultados": 0
-      },
-      {
-        "fecha": "2026-06-16",
-        "campana": "C1 - Convenio por Sectores - Jun2026",
-        "inversion": 36950,
-        "impresiones": 3226,
-        "clics": 207,
-        "resultados": 27
-      },
-      {
-        "fecha": "2026-06-16",
-        "campana": "C7 - Concurso mundialista",
-        "inversion": 105574,
-        "impresiones": 9339,
-        "clics": 299,
-        "resultados": 27
-      },
-      {
-        "fecha": "2026-06-16",
-        "campana": "Campaña de formulario Copia 06/05/2026",
-        "inversion": 98974,
-        "impresiones": 6780,
-        "clics": 391,
-        "resultados": 0
-      },
-      {
-        "fecha": "2026-06-17",
-        "campana": "C1 - Convenio por Sectores - Jun2026",
-        "inversion": 63285,
-        "impresiones": 4372,
-        "clics": 194,
-        "resultados": 36
-      },
-      {
-        "fecha": "2026-06-17",
-        "campana": "C7 - Concurso mundialista",
-        "inversion": 107327,
-        "impresiones": 11430,
-        "clics": 478,
-        "resultados": 49
-      },
-      {
-        "fecha": "2026-06-17",
-        "campana": "C7 - Concurso mundialista - Conversión personalizada",
-        "inversion": 0,
-        "impresiones": 0,
-        "clics": 0,
-        "resultados": 0
-      },
-      {
-        "fecha": "2026-06-17",
-        "campana": "Campaña de formulario Copia 06/05/2026",
-        "inversion": 76492,
-        "impresiones": 4443,
-        "clics": 265,
-        "resultados": 0
-      },
-      {
-        "fecha": "2026-06-18",
-        "campana": "C1 - Convenio por Sectores - Jun2026",
-        "inversion": 63446,
-        "impresiones": 4815,
-        "clics": 185,
-        "resultados": 34
-      },
-      {
-        "fecha": "2026-06-18",
-        "campana": "C7 - Concurso mundialista",
-        "inversion": 122379,
-        "impresiones": 13270,
-        "clics": 522,
-        "resultados": 66
-      },
-      {
-        "fecha": "2026-06-18",
-        "campana": "Campaña de formulario Copia 06/05/2026",
-        "inversion": 84565,
-        "impresiones": 4988,
-        "clics": 275,
-        "resultados": 0
-      },
       {
         "fecha": "2026-06-19",
         "campana": "C1 - Convenio por Sectores - Jun2026",
@@ -8558,16 +8310,16 @@
       {
         "fecha": "2026-12-07",
         "campana": "C2 - Empleados sector privado - Oct2026",
-        "inversion": 195492,
-        "impresiones": 17094,
+        "inversion": 195507,
+        "impresiones": 17095,
         "clics": 606,
         "resultados": 53
       },
       {
         "fecha": "2026-12-07",
         "campana": "C4 - Retargeting caliente - Oct2026",
-        "inversion": 214080,
-        "impresiones": 18384,
+        "inversion": 214094,
+        "impresiones": 18385,
         "clics": 738,
         "resultados": 58
       },
@@ -8582,24 +8334,24 @@
       {
         "fecha": "2026-12-08",
         "campana": "C1 - Convenio por sectores - Oct2026",
-        "inversion": 121376,
-        "impresiones": 13391,
+        "inversion": 121444,
+        "impresiones": 13402,
         "clics": 570,
         "resultados": 43
       },
       {
         "fecha": "2026-12-08",
         "campana": "C2 - Empleados sector privado - Oct2026",
-        "inversion": 161050,
-        "impresiones": 15656,
-        "clics": 603,
+        "inversion": 161453,
+        "impresiones": 15686,
+        "clics": 605,
         "resultados": 36
       },
       {
         "fecha": "2026-12-08",
         "campana": "C4 - Retargeting caliente - Oct2026",
-        "inversion": 149124,
-        "impresiones": 14401,
+        "inversion": 149323,
+        "impresiones": 14421,
         "clics": 457,
         "resultados": 40
       },
@@ -8614,110 +8366,278 @@
       {
         "fecha": "2026-12-09",
         "campana": "C1 - Convenio por sectores - Oct2026",
-        "inversion": 76375,
-        "impresiones": 8766,
-        "clics": 383,
-        "resultados": 20
+        "inversion": 151760,
+        "impresiones": 16796,
+        "clics": 715,
+        "resultados": 39
       },
       {
         "fecha": "2026-12-09",
         "campana": "C2 - Empleados sector privado - Oct2026",
-        "inversion": 111222,
-        "impresiones": 10493,
-        "clics": 390,
-        "resultados": 17
-      },
-      {
-        "fecha": "2026-12-09",
-        "campana": "C4 - Retargeting caliente - Oct2026",
-        "inversion": 117025,
-        "impresiones": 10922,
-        "clics": 410,
+        "inversion": 196209,
+        "impresiones": 17319,
+        "clics": 700,
         "resultados": 35
       },
       {
         "fecha": "2026-12-09",
+        "campana": "C4 - Retargeting caliente - Oct2026",
+        "inversion": 219215,
+        "impresiones": 19506,
+        "clics": 729,
+        "resultados": 66
+      },
+      {
+        "fecha": "2026-12-09",
         "campana": "Campaña de formulario Copia 06/05/2026",
-        "inversion": 2539,
-        "impresiones": 324,
+        "inversion": 2682,
+        "impresiones": 329,
         "clics": 31,
         "resultados": 0
+      },
+      {
+        "fecha": "2026-12-10",
+        "campana": "C1 - Convenio por sectores - Oct2026",
+        "inversion": 126829,
+        "impresiones": 15031,
+        "clics": 595,
+        "resultados": 40
+      },
+      {
+        "fecha": "2026-12-10",
+        "campana": "C2 - Empleados sector privado - Oct2026",
+        "inversion": 180725,
+        "impresiones": 15540,
+        "clics": 586,
+        "resultados": 42
+      },
+      {
+        "fecha": "2026-12-10",
+        "campana": "C4 - Retargeting caliente - Oct2026",
+        "inversion": 193660,
+        "impresiones": 18052,
+        "clics": 648,
+        "resultados": 57
+      },
+      {
+        "fecha": "2026-12-11",
+        "campana": "C1 - Convenio por sectores - Oct2026",
+        "inversion": 152969,
+        "impresiones": 18976,
+        "clics": 637,
+        "resultados": 43
+      },
+      {
+        "fecha": "2026-12-11",
+        "campana": "C2 - Empleados sector privado - Oct2026",
+        "inversion": 179185,
+        "impresiones": 15743,
+        "clics": 560,
+        "resultados": 41
+      },
+      {
+        "fecha": "2026-12-11",
+        "campana": "C4 - Retargeting caliente - Oct2026",
+        "inversion": 225950,
+        "impresiones": 20152,
+        "clics": 722,
+        "resultados": 60
+      },
+      {
+        "fecha": "2026-12-12",
+        "campana": "C1 - Convenio por sectores - Oct2026",
+        "inversion": 132636,
+        "impresiones": 14436,
+        "clics": 609,
+        "resultados": 41
+      },
+      {
+        "fecha": "2026-12-12",
+        "campana": "C2 - Empleados sector privado - Oct2026",
+        "inversion": 172461,
+        "impresiones": 15519,
+        "clics": 608,
+        "resultados": 44
+      },
+      {
+        "fecha": "2026-12-12",
+        "campana": "C4 - Retargeting caliente - Oct2026",
+        "inversion": 212549,
+        "impresiones": 16801,
+        "clics": 650,
+        "resultados": 51
+      },
+      {
+        "fecha": "2026-12-13",
+        "campana": "C1 - Convenio por sectores - Oct2026",
+        "inversion": 150261,
+        "impresiones": 15814,
+        "clics": 688,
+        "resultados": 38
+      },
+      {
+        "fecha": "2026-12-13",
+        "campana": "C2 - Empleados sector privado - Oct2026",
+        "inversion": 191575,
+        "impresiones": 17167,
+        "clics": 660,
+        "resultados": 30
+      },
+      {
+        "fecha": "2026-12-13",
+        "campana": "C4 - Retargeting caliente - Oct2026",
+        "inversion": 231393,
+        "impresiones": 20308,
+        "clics": 653,
+        "resultados": 41
+      },
+      {
+        "fecha": "2026-12-14",
+        "campana": "C1 - Convenio por sectores - Oct2026",
+        "inversion": 188794,
+        "impresiones": 20137,
+        "clics": 763,
+        "resultados": 49
+      },
+      {
+        "fecha": "2026-12-14",
+        "campana": "C2 - Empleados sector privado - Oct2026",
+        "inversion": 204306,
+        "impresiones": 18527,
+        "clics": 652,
+        "resultados": 42
+      },
+      {
+        "fecha": "2026-12-14",
+        "campana": "C4 - Retargeting caliente - Oct2026",
+        "inversion": 266825,
+        "impresiones": 23274,
+        "clics": 779,
+        "resultados": 54
+      },
+      {
+        "fecha": "2026-12-15",
+        "campana": "C1 - Convenio por sectores - Oct2026",
+        "inversion": 149739,
+        "impresiones": 21358,
+        "clics": 702,
+        "resultados": 36
+      },
+      {
+        "fecha": "2026-12-15",
+        "campana": "C2 - Empleados sector privado - Oct2026",
+        "inversion": 229629,
+        "impresiones": 23786,
+        "clics": 903,
+        "resultados": 49
+      },
+      {
+        "fecha": "2026-12-15",
+        "campana": "C4 - Retargeting caliente - Oct2026",
+        "inversion": 241839,
+        "impresiones": 21744,
+        "clics": 781,
+        "resultados": 57
+      },
+      {
+        "fecha": "2026-12-16",
+        "campana": "C1 - Convenio por sectores - Oct2026",
+        "inversion": 81633,
+        "impresiones": 10392,
+        "clics": 360,
+        "resultados": 19
+      },
+      {
+        "fecha": "2026-12-16",
+        "campana": "C2 - Empleados sector privado - Oct2026",
+        "inversion": 70678,
+        "impresiones": 7290,
+        "clics": 245,
+        "resultados": 15
+      },
+      {
+        "fecha": "2026-12-16",
+        "campana": "C4 - Retargeting caliente - Oct2026",
+        "inversion": 73971,
+        "impresiones": 7229,
+        "clics": 308,
+        "resultados": 19
       }
     ]
   },
   "google_ads": {
-    "inversion": 612124,
-    "impresiones": 5470,
-    "clics": 979,
-    "conversiones": 121.0,
-    "costo_por_conversion": 5058.88,
+    "inversion": 615650,
+    "impresiones": 5211,
+    "clics": 908,
+    "conversiones": 130.0,
+    "costo_por_conversion": 4735.77,
     "campanas": [
       {
         "nombre": "C6 - Búsqueda - Reportados - Jun2026",
         "estado": "Enabled",
         "tipo": "Busqueda",
-        "impresiones": 2865,
-        "clics": 534,
-        "ctr": 18.64,
-        "cpc_promedio": 645.69,
+        "impresiones": 2584,
+        "clics": 499,
+        "ctr": 19.31,
+        "cpc_promedio": 687.0,
         "presupuesto_dia": 48000,
-        "gasto": 344799,
-        "conversiones": 71.5,
-        "costo_por_conversion": 4822.37,
+        "gasto": 342812,
+        "conversiones": 77.5,
+        "costo_por_conversion": 4423.96,
         "prev": {
-          "impresiones": 2837,
-          "clics": 562,
-          "ctr": 19.81,
-          "cpc_promedio": 599.3,
-          "gasto": 336807,
-          "conversiones": 92.5,
-          "costo_por_conversion": 3641.16
+          "impresiones": 2863,
+          "clics": 533,
+          "ctr": 18.62,
+          "cpc_promedio": 646.57,
+          "gasto": 344620,
+          "conversiones": 72.5,
+          "costo_por_conversion": 4753.38
         }
       },
       {
         "nombre": "C5 - Búsqueda - Libranza Nómina - Jun2026",
         "estado": "Enabled",
         "tipo": "Busqueda",
-        "impresiones": 2605,
-        "clics": 445,
-        "ctr": 17.08,
-        "cpc_promedio": 600.73,
+        "impresiones": 2627,
+        "clics": 409,
+        "ctr": 15.57,
+        "cpc_promedio": 667.09,
         "presupuesto_dia": 38000,
-        "gasto": 267325,
-        "conversiones": 49.5,
-        "costo_por_conversion": 5400.51,
+        "gasto": 272838,
+        "conversiones": 52.5,
+        "costo_por_conversion": 5195.9,
         "prev": {
-          "impresiones": 2879,
-          "clics": 505,
-          "ctr": 17.54,
-          "cpc_promedio": 547.01,
-          "gasto": 276238,
-          "conversiones": 73.2,
-          "costo_por_conversion": 3775.46
+          "impresiones": 2605,
+          "clics": 445,
+          "ctr": 17.08,
+          "cpc_promedio": 600.73,
+          "gasto": 267325,
+          "conversiones": 51.5,
+          "costo_por_conversion": 5190.78
         }
       }
     ],
-    "inversion_prev": 613045,
-    "impresiones_prev": 5716,
-    "clics_prev": 1067,
-    "conversiones_prev": 165.7,
-    "costo_por_conversion_prev": 3700.48,
+    "inversion_prev": 611945,
+    "impresiones_prev": 5468,
+    "clics_prev": 978,
+    "conversiones_prev": 124.0,
+    "costo_por_conversion_prev": 4935.04,
     "meses": [
       {
         "label": "Dic 2026",
-        "inversion": 762990,
-        "impresiones": 6879,
-        "clics": 1239,
-        "conversiones": 151.0,
-        "costo_por_conversion": 5052.91
+        "inversion": 1365794,
+        "impresiones": 11996,
+        "clics": 2129,
+        "conversiones": 280.0,
+        "costo_por_conversion": 4877.83
       },
       {
         "label": "Nov 2026",
         "inversion": 2651022,
         "impresiones": 26528,
         "clics": 4647,
-        "conversiones": 731.0,
-        "costo_por_conversion": 3626.58
+        "conversiones": 738.0,
+        "costo_por_conversion": 3592.18
       },
       {
         "label": "Oct 2026",
@@ -8729,55 +8649,6 @@
       }
     ],
     "diario": [
-      {
-        "fecha": "2026-06-12",
-        "inversion": 9920,
-        "impresiones": 11,
-        "clics": 3,
-        "conversiones": 3.0
-      },
-      {
-        "fecha": "2026-06-13",
-        "inversion": 98727,
-        "impresiones": 140,
-        "clics": 34,
-        "conversiones": 7.5
-      },
-      {
-        "fecha": "2026-06-14",
-        "inversion": 159109,
-        "impresiones": 483,
-        "clics": 88,
-        "conversiones": 8.5
-      },
-      {
-        "fecha": "2026-06-15",
-        "inversion": 94907,
-        "impresiones": 245,
-        "clics": 50,
-        "conversiones": 5.0
-      },
-      {
-        "fecha": "2026-06-16",
-        "inversion": 81433,
-        "impresiones": 269,
-        "clics": 56,
-        "conversiones": 12.0
-      },
-      {
-        "fecha": "2026-06-17",
-        "inversion": 69976,
-        "impresiones": 274,
-        "clics": 86,
-        "conversiones": 8.0
-      },
-      {
-        "fecha": "2026-06-18",
-        "inversion": 25838,
-        "impresiones": 112,
-        "clics": 39,
-        "conversiones": 0.0
-      },
       {
         "fecha": "2026-06-19",
         "inversion": 32884,
@@ -9756,7 +9627,7 @@
         "inversion": 83083,
         "impresiones": 934,
         "clics": 141,
-        "conversiones": 25.0
+        "conversiones": 26.5
       },
       {
         "fecha": "2026-11-06",
@@ -9791,7 +9662,7 @@
         "inversion": 84357,
         "impresiones": 886,
         "clics": 162,
-        "conversiones": 26.5
+        "conversiones": 27.0
       },
       {
         "fecha": "2026-11-11",
@@ -9840,7 +9711,7 @@
         "inversion": 107026,
         "impresiones": 1142,
         "clics": 196,
-        "conversiones": 35.0
+        "conversiones": 36.0
       },
       {
         "fecha": "2026-11-18",
@@ -9882,7 +9753,7 @@
         "inversion": 97924,
         "impresiones": 911,
         "clics": 218,
-        "conversiones": 31.5
+        "conversiones": 32.5
       },
       {
         "fecha": "2026-11-24",
@@ -9896,7 +9767,7 @@
         "inversion": 90195,
         "impresiones": 832,
         "clics": 185,
-        "conversiones": 28.7
+        "conversiones": 29.7
       },
       {
         "fecha": "2026-11-26",
@@ -9917,7 +9788,7 @@
         "inversion": 87677,
         "impresiones": 753,
         "clics": 132,
-        "conversiones": 21.0
+        "conversiones": 23.0
       },
       {
         "fecha": "2026-11-29",
@@ -9952,14 +9823,14 @@
         "inversion": 91428,
         "impresiones": 857,
         "clics": 158,
-        "conversiones": 13.0
+        "conversiones": 14.0
       },
       {
         "fecha": "2026-12-04",
         "inversion": 88095,
         "impresiones": 803,
         "clics": 146,
-        "conversiones": 14.5
+        "conversiones": 15.5
       },
       {
         "fecha": "2026-12-05",
@@ -9973,13 +9844,13 @@
         "inversion": 54536,
         "impresiones": 482,
         "clics": 92,
-        "conversiones": 16.0
+        "conversiones": 17.0
       },
       {
         "fecha": "2026-12-07",
-        "inversion": 119501,
-        "impresiones": 1151,
-        "clics": 183,
+        "inversion": 119322,
+        "impresiones": 1149,
+        "clics": 182,
         "conversiones": 22.0
       },
       {
@@ -9991,133 +9862,62 @@
       },
       {
         "fecha": "2026-12-09",
-        "inversion": 62685,
-        "impresiones": 444,
-        "clics": 93,
-        "conversiones": 5.0
+        "inversion": 92092,
+        "impresiones": 715,
+        "clics": 146,
+        "conversiones": 21.0
+      },
+      {
+        "fecha": "2026-12-10",
+        "inversion": 84639,
+        "impresiones": 717,
+        "clics": 134,
+        "conversiones": 24.0
+      },
+      {
+        "fecha": "2026-12-11",
+        "inversion": 90398,
+        "impresiones": 765,
+        "clics": 139,
+        "conversiones": 18.0
+      },
+      {
+        "fecha": "2026-12-12",
+        "inversion": 91024,
+        "impresiones": 746,
+        "clics": 124,
+        "conversiones": 16.0
+      },
+      {
+        "fecha": "2026-12-13",
+        "inversion": 86920,
+        "impresiones": 706,
+        "clics": 114,
+        "conversiones": 16.0
+      },
+      {
+        "fecha": "2026-12-14",
+        "inversion": 84219,
+        "impresiones": 770,
+        "clics": 129,
+        "conversiones": 19.0
+      },
+      {
+        "fecha": "2026-12-15",
+        "inversion": 86358,
+        "impresiones": 792,
+        "clics": 122,
+        "conversiones": 16.0
+      },
+      {
+        "fecha": "2026-12-16",
+        "inversion": 50018,
+        "impresiones": 352,
+        "clics": 76,
+        "conversiones": 1.0
       }
     ],
     "diario_campanas": [
-      {
-        "fecha": "2026-06-12",
-        "campana": "C5 - Búsqueda - Libranza Nómina - Jun2026",
-        "inversion": 9920,
-        "impresiones": 11,
-        "clics": 3,
-        "conversiones": 3.0
-      },
-      {
-        "fecha": "2026-06-13",
-        "campana": "Búsqueda - Mayo 2026",
-        "inversion": 0,
-        "impresiones": 1,
-        "clics": 0,
-        "conversiones": 0.0
-      },
-      {
-        "fecha": "2026-06-13",
-        "campana": "C6 - Búsqueda - Reportados - Jun2026",
-        "inversion": 18747,
-        "impresiones": 42,
-        "clics": 14,
-        "conversiones": 4.5
-      },
-      {
-        "fecha": "2026-06-13",
-        "campana": "C5 - Búsqueda - Libranza Nómina - Jun2026",
-        "inversion": 79980,
-        "impresiones": 97,
-        "clics": 20,
-        "conversiones": 3.0
-      },
-      {
-        "fecha": "2026-06-14",
-        "campana": "Búsqueda - Mayo 2026",
-        "inversion": 39754,
-        "impresiones": 123,
-        "clics": 16,
-        "conversiones": 2.0
-      },
-      {
-        "fecha": "2026-06-14",
-        "campana": "C6 - Búsqueda - Reportados - Jun2026",
-        "inversion": 39845,
-        "impresiones": 153,
-        "clics": 31,
-        "conversiones": 3.5
-      },
-      {
-        "fecha": "2026-06-14",
-        "campana": "C5 - Búsqueda - Libranza Nómina - Jun2026",
-        "inversion": 79510,
-        "impresiones": 207,
-        "clics": 41,
-        "conversiones": 3.0
-      },
-      {
-        "fecha": "2026-06-15",
-        "campana": "C6 - Búsqueda - Reportados - Jun2026",
-        "inversion": 39996,
-        "impresiones": 114,
-        "clics": 27,
-        "conversiones": 3.0
-      },
-      {
-        "fecha": "2026-06-15",
-        "campana": "C5 - Búsqueda - Libranza Nómina - Jun2026",
-        "inversion": 54911,
-        "impresiones": 131,
-        "clics": 23,
-        "conversiones": 2.0
-      },
-      {
-        "fecha": "2026-06-16",
-        "campana": "C6 - Búsqueda - Reportados - Jun2026",
-        "inversion": 28495,
-        "impresiones": 82,
-        "clics": 26,
-        "conversiones": 4.0
-      },
-      {
-        "fecha": "2026-06-16",
-        "campana": "C5 - Búsqueda - Libranza Nómina - Jun2026",
-        "inversion": 52938,
-        "impresiones": 187,
-        "clics": 30,
-        "conversiones": 8.0
-      },
-      {
-        "fecha": "2026-06-17",
-        "campana": "C6 - Búsqueda - Reportados - Jun2026",
-        "inversion": 19445,
-        "impresiones": 106,
-        "clics": 27,
-        "conversiones": 2.0
-      },
-      {
-        "fecha": "2026-06-17",
-        "campana": "C5 - Búsqueda - Libranza Nómina - Jun2026",
-        "inversion": 50531,
-        "impresiones": 168,
-        "clics": 59,
-        "conversiones": 6.0
-      },
-      {
-        "fecha": "2026-06-18",
-        "campana": "C6 - Búsqueda - Reportados - Jun2026",
-        "inversion": 20233,
-        "impresiones": 85,
-        "clics": 26,
-        "conversiones": 0.0
-      },
-      {
-        "fecha": "2026-06-18",
-        "campana": "C5 - Búsqueda - Libranza Nómina - Jun2026",
-        "inversion": 5605,
-        "impresiones": 27,
-        "clics": 13,
-        "conversiones": 0.0
-      },
       {
         "fecha": "2026-06-19",
         "campana": "C6 - Búsqueda - Reportados - Jun2026",
@@ -12548,7 +12348,7 @@
         "inversion": 38455,
         "impresiones": 358,
         "clics": 68,
-        "conversiones": 9.0
+        "conversiones": 10.0
       },
       {
         "fecha": "2026-11-05",
@@ -12556,7 +12356,7 @@
         "inversion": 30066,
         "impresiones": 369,
         "clics": 57,
-        "conversiones": 12.0
+        "conversiones": 12.5
       },
       {
         "fecha": "2026-11-05",
@@ -12676,7 +12476,7 @@
         "inversion": 31446,
         "impresiones": 351,
         "clics": 57,
-        "conversiones": 10.5
+        "conversiones": 11.0
       },
       {
         "fecha": "2026-11-10",
@@ -12796,7 +12596,7 @@
         "inversion": 61011,
         "impresiones": 630,
         "clics": 107,
-        "conversiones": 17.0
+        "conversiones": 18.0
       },
       {
         "fecha": "2026-11-17",
@@ -12900,7 +12700,7 @@
         "inversion": 45223,
         "impresiones": 440,
         "clics": 103,
-        "conversiones": 12.0
+        "conversiones": 13.0
       },
       {
         "fecha": "2026-11-24",
@@ -12932,7 +12732,7 @@
         "inversion": 41721,
         "impresiones": 434,
         "clics": 97,
-        "conversiones": 11.7
+        "conversiones": 12.7
       },
       {
         "fecha": "2026-11-26",
@@ -12972,7 +12772,7 @@
         "inversion": 49898,
         "impresiones": 350,
         "clics": 75,
-        "conversiones": 12.5
+        "conversiones": 14.5
       },
       {
         "fecha": "2026-11-28",
@@ -13052,7 +12852,7 @@
         "inversion": 50254,
         "impresiones": 453,
         "clics": 90,
-        "conversiones": 5.0
+        "conversiones": 6.0
       },
       {
         "fecha": "2026-12-03",
@@ -13076,7 +12876,7 @@
         "inversion": 39685,
         "impresiones": 421,
         "clics": 73,
-        "conversiones": 6.5
+        "conversiones": 7.5
       },
       {
         "fecha": "2026-12-05",
@@ -13108,14 +12908,14 @@
         "inversion": 32341,
         "impresiones": 300,
         "clics": 56,
-        "conversiones": 8.0
+        "conversiones": 9.0
       },
       {
         "fecha": "2026-12-07",
         "campana": "C6 - Búsqueda - Reportados - Jun2026",
-        "inversion": 80375,
-        "impresiones": 711,
-        "clics": 119,
+        "inversion": 80196,
+        "impresiones": 709,
+        "clics": 118,
         "conversiones": 17.0
       },
       {
@@ -13145,24 +12945,136 @@
       {
         "fecha": "2026-12-09",
         "campana": "C6 - Búsqueda - Reportados - Jun2026",
-        "inversion": 31530,
-        "impresiones": 195,
-        "clics": 46,
-        "conversiones": 3.0
+        "inversion": 47828,
+        "impresiones": 325,
+        "clics": 74,
+        "conversiones": 10.0
       },
       {
         "fecha": "2026-12-09",
         "campana": "C5 - Búsqueda - Libranza Nómina - Jun2026",
-        "inversion": 31155,
-        "impresiones": 249,
-        "clics": 47,
-        "conversiones": 2.0
+        "inversion": 44264,
+        "impresiones": 390,
+        "clics": 72,
+        "conversiones": 11.0
+      },
+      {
+        "fecha": "2026-12-10",
+        "campana": "C6 - Búsqueda - Reportados - Jun2026",
+        "inversion": 46919,
+        "impresiones": 340,
+        "clics": 72,
+        "conversiones": 18.0
+      },
+      {
+        "fecha": "2026-12-10",
+        "campana": "C5 - Búsqueda - Libranza Nómina - Jun2026",
+        "inversion": 37720,
+        "impresiones": 377,
+        "clics": 62,
+        "conversiones": 6.0
+      },
+      {
+        "fecha": "2026-12-11",
+        "campana": "C6 - Búsqueda - Reportados - Jun2026",
+        "inversion": 52038,
+        "impresiones": 378,
+        "clics": 80,
+        "conversiones": 9.0
+      },
+      {
+        "fecha": "2026-12-11",
+        "campana": "C5 - Búsqueda - Libranza Nómina - Jun2026",
+        "inversion": 38360,
+        "impresiones": 387,
+        "clics": 59,
+        "conversiones": 9.0
+      },
+      {
+        "fecha": "2026-12-12",
+        "campana": "C6 - Búsqueda - Reportados - Jun2026",
+        "inversion": 53443,
+        "impresiones": 421,
+        "clics": 74,
+        "conversiones": 11.0
+      },
+      {
+        "fecha": "2026-12-12",
+        "campana": "C5 - Búsqueda - Libranza Nómina - Jun2026",
+        "inversion": 37581,
+        "impresiones": 325,
+        "clics": 50,
+        "conversiones": 5.0
+      },
+      {
+        "fecha": "2026-12-13",
+        "campana": "C6 - Búsqueda - Reportados - Jun2026",
+        "inversion": 50672,
+        "impresiones": 353,
+        "clics": 66,
+        "conversiones": 9.0
+      },
+      {
+        "fecha": "2026-12-13",
+        "campana": "C5 - Búsqueda - Libranza Nómina - Jun2026",
+        "inversion": 36248,
+        "impresiones": 353,
+        "clics": 48,
+        "conversiones": 7.0
+      },
+      {
+        "fecha": "2026-12-14",
+        "campana": "C6 - Búsqueda - Reportados - Jun2026",
+        "inversion": 45236,
+        "impresiones": 402,
+        "clics": 71,
+        "conversiones": 13.0
+      },
+      {
+        "fecha": "2026-12-14",
+        "campana": "C5 - Búsqueda - Libranza Nómina - Jun2026",
+        "inversion": 38984,
+        "impresiones": 368,
+        "clics": 58,
+        "conversiones": 6.0
+      },
+      {
+        "fecha": "2026-12-15",
+        "campana": "C6 - Búsqueda - Reportados - Jun2026",
+        "inversion": 46676,
+        "impresiones": 365,
+        "clics": 62,
+        "conversiones": 7.5
+      },
+      {
+        "fecha": "2026-12-15",
+        "campana": "C5 - Búsqueda - Libranza Nómina - Jun2026",
+        "inversion": 39682,
+        "impresiones": 427,
+        "clics": 60,
+        "conversiones": 8.5
+      },
+      {
+        "fecha": "2026-12-16",
+        "campana": "C6 - Búsqueda - Reportados - Jun2026",
+        "inversion": 26845,
+        "impresiones": 167,
+        "clics": 41,
+        "conversiones": 0.0
+      },
+      {
+        "fecha": "2026-12-16",
+        "campana": "C5 - Búsqueda - Libranza Nómina - Jun2026",
+        "inversion": 23174,
+        "impresiones": 185,
+        "clics": 35,
+        "conversiones": 1.0
       }
     ]
   },
-  "periodo_desde": "2026-12-02",
-  "periodo_hasta": "2026-12-08",
-  "periodo_prev_desde": "2026-11-25",
-  "periodo_prev_hasta": "2026-12-01",
-  "actualizado": "2026-12-09T14:48:24"
+  "periodo_desde": "2026-12-09",
+  "periodo_hasta": "2026-12-15",
+  "periodo_prev_desde": "2026-12-02",
+  "periodo_prev_hasta": "2026-12-08",
+  "actualizado": "2026-12-16T14:15:00"
 }
